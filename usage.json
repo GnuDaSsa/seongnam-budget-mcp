@@ -1,11 +1,11 @@
 {
   "timezone": "Asia/Seoul",
   "first_day": "2026-11-24",
-  "last_day": "2026-12-30",
-  "total_calls": 17903,
+  "last_day": "2026-12-31",
+  "total_calls": 17915,
   "benchmark_calls": 17379,
-  "unclassified_calls": 524,
-  "success_calls": 17876,
+  "unclassified_calls": 536,
+  "success_calls": 17888,
   "error_calls": 27,
   "daily": [
     {
@@ -274,6 +274,14 @@
     },
     {
       "day": "2026-12-30",
+      "total_calls": 12,
+      "benchmark_calls": 0,
+      "unclassified_calls": 12,
+      "success_calls": 12,
+      "error_calls": 0
+    },
+    {
+      "day": "2026-12-31",
       "total_calls": 1,
       "benchmark_calls": 0,
       "unclassified_calls": 1,
